@@ -2,7 +2,7 @@
 
 import PackageDescription
 
-let releaseBase = "https://github.com/FeltClinic/felt-embedded-care-ios/releases/download/v1.21.0"
+let releaseBase = "https://github.com/FeltClinic/felt-embedded-care-ios/releases/download/v1.21.1"
 
 let package = Package(
     name: "FeltEmbeddedCare",
@@ -17,17 +17,17 @@ let package = Package(
         .binaryTarget(
             name: "FeltEmbeddedCare",
             url: "\(releaseBase)/FeltEmbeddedCare.xcframework.zip",
-            checksum: "c5b671af46083956df848339039eb0ea36fa8f2ab1ac3e936c1873b7b3556bfb"
+            checksum: "e0fd2ebabe632c485bf8a05ca70e600b6f73ffc76963f2553d349e71c29d635d"
         ),
         .binaryTarget(
             name: "Capacitor",
             url: "\(releaseBase)/Capacitor.xcframework.zip",
-            checksum: "3bdc75b6df38ad1d078b9bb92da165c6c86884b3e784e87967eaf54289755821"
+            checksum: "38958cd9a393dcbf736de6a4ed3a58de7e2af0176d7744013cff97e3b8197404"
         ),
         .binaryTarget(
             name: "Cordova",
             url: "\(releaseBase)/Cordova.xcframework.zip",
-            checksum: "06b8373df6a85d87c4504c6dfb2ad4e539327669702e3b60971c4e865e0d5233"
+            checksum: "7f3c08a6239f8acd3ef403b03bc70bd7ba4e9bf7480ce1f4b0f31f0e05367e62"
         ),
         .target(
             name: "FeltDependencies",
