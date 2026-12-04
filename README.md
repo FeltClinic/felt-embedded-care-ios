@@ -69,5 +69,6 @@ Reach out to sid (at) feltclinic.com or josh (at) feltclinic.com if you are not 
 
 
 ### Email
+Compliance or support questions can be sent to this inbox
 
-* SDKsupport@feltclinic.com (at) feltclinic.com
+* eng-team@feltclinic.com (at) feltclinic.com
